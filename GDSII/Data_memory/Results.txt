@@ -1,0 +1,39 @@
+DATA MEMORY - RTL TO GDSII
+Technology: SKY130A
+Flow: OpenLane 2.3.10
+
+DESIGN SPECIFICATIONS
+- Design: 1024 x 32-bit Data Memory
+- Capacity: 32,768 bits (32 KiB)
+- Synchronous read and write
+- 4 byte-write enables
+
+SYNTHESIS
+- Number of cells: 89,437
+- Synthesis cell area: 1,337,756.764801 um^2
+- Memory macros inferred: 0
+- Sequential cell area: 697,669.12 um^2
+
+PHYSICAL VERIFICATION
+- LVS: PASS
+- Magic DRC: PASS (0 violations)
+- Antenna check: FAIL
+  - Pin violations: 294
+  - Net violations: 253
+
+POST-ROUTE TIMING
+- Worst setup slack: -1.2077 ns
+- Worst hold slack: -1.4542 ns
+- Setup violation count: 80
+- Hold violation count: 18,761
+- Maximum capacitance violations: 675
+- Maximum slew violations: 2,269
+
+FINAL STATUS
+GDS streamout completed.
+LVS and Magic DRC passed.
+Antenna violations and timing violations remain.
+The design is not timing-clean or fully sign-off ready.
+
+Note: OpenLane stopped during final reporting because of deferred
+hold violations. A final metrics.json was not generated.

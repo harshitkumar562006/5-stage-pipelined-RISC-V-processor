@@ -1,0 +1,18 @@
+32-BIT COMBINATIONAL ALU
+Technology: SkyWater SKY130A (130 nm)
+
+FINAL PHYSICAL DESIGN RESULTS
+
+Standard Cell Area: 9975.82 um^2
+Worst Negative Slack (WNS): -3.6108 ns
+Total Negative Slack (TNS): -72.6725 ns
+Setup Violations: 96
+Maximum Slew Violations: 11
+
+LVS: Passed
+DRC / Manufacturability: Passed
+GDSII: Generated
+
+Timing Limitation:
+Negative setup slack and slew violations remain at slow process corners.
+Further timing optimization is required.
